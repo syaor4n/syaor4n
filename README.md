@@ -1,6 +1,6 @@
 <img src="assets/profile.png" width="100%" alt="Syaor4n — Kenny Nguyen, AI developer in Bordeaux, France">
 
-<p><a href="#abilities"><picture><source media="(max-width: 640px)" srcset="assets/nav-abilities-mobile.png"><img src="assets/nav-abilities.png" width="32%" alt="Abilities"></picture></a> <a href="#off-duty"><picture><source media="(max-width: 640px)" srcset="assets/nav-off-duty-mobile.png"><img src="assets/nav-off-duty.png" width="32%" alt="Off duty"></picture></a> <a href="#contact"><picture><source media="(max-width: 640px)" srcset="assets/nav-contact-mobile.png"><img src="assets/nav-contact.png" width="32%" alt="Contact"></picture></a></p>
+<p><a href="#user-content-abilities"><picture><source media="(max-width: 640px)" srcset="assets/nav-abilities-mobile.png"><img src="assets/nav-abilities.png" width="32%" alt="Abilities"></picture></a> <a href="#user-content-off-duty"><picture><source media="(max-width: 640px)" srcset="assets/nav-off-duty-mobile.png"><img src="assets/nav-off-duty.png" width="32%" alt="Off duty"></picture></a> <a href="#user-content-contact"><picture><source media="(max-width: 640px)" srcset="assets/nav-contact-mobile.png"><img src="assets/nav-contact.png" width="32%" alt="Contact"></picture></a></p>
 
 **Hi, I’m Kenny.** I’m an independent AI developer in Bordeaux. I build search and vision tools around the way people already work.
 
